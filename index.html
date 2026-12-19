@@ -7,10 +7,17 @@
   <style>
     html, body { margin: 0; background: #fff; }
     /* Le menu occupe toute la largeur de l'écran ; zoom possible au pincement */
-    img { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; }
+    .menu { display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto; }
+    /* QR code discret en pied de page, pour partager le menu */
+    footer { text-align: center; padding: 24px 0 32px; color: #999; font: 12px/1.4 sans-serif; }
+    footer img { display: block; width: 72px; height: 72px; margin: 0 auto 6px; opacity: .6; }
   </style>
 </head>
 <body>
-  <img src="menu-ker-segonzac.png" alt="Menu de Ker Segonzac">
+  <img class="menu" src="menu-ker-segonzac.png" alt="Menu de Ker Segonzac">
+  <footer>
+    <img src="qrcode-menu.svg" alt="QR code du menu">
+    Partager ce menu
+  </footer>
 </body>
 </html>
