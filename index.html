@@ -11,6 +11,14 @@
     /* QR code discret en pied de page, pour partager le menu */
     footer { text-align: center; padding: 24px 0 32px; color: #999; font: 12px/1.4 sans-serif; }
     footer img { display: block; width: 72px; height: 72px; margin: 0 auto 6px; opacity: .6; }
+
+    /* Impression : menu et QR code sur une seule page A4 */
+    @page { size: A4; margin: 10mm; }
+    @media print {
+      .menu { width: auto; max-width: 100%; height: 240mm; }
+      footer { padding: 4mm 0 0; break-inside: avoid; }
+      footer img { width: 20mm; height: 20mm; margin-bottom: 1mm; opacity: 1; }
+    }
   </style>
 </head>
 <body>
